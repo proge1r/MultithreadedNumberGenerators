@@ -1,0 +1,53 @@
+﻿<Window x:Class="SysTask.ThreadLifecycleManager.Sources.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Multi-Threaded Number Generator" Height="500" Width="700" Background="#2D2D30">
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" BorderBrush="#3F3F46" BorderThickness="1" Margin="5" Padding="10" Background="#1E1E1E">
+            <StackPanel>
+                <TextBlock Text="Prime Numbers Generator" Foreground="#007ACC" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                <UniformGrid Columns="2" Margin="0,5">
+                    <TextBlock Text="Start:" Foreground="White" VerticalAlignment="Center"/>
+                    <TextBox Name="PrimeStartInput" Text="2" Background="#333337" Foreground="White" BorderBrush="#3F3F46"/>
+                    <TextBlock Text="End (opt):" Foreground="White" VerticalAlignment="Center" Margin="0,5,0,0"/>
+                    <TextBox Name="PrimeEndInput" Background="#333337" Foreground="White" BorderBrush="#3F3F46" Margin="0,5,0,0"/>
+                </UniformGrid>
+                <ListBox Name="PrimeListBox" Height="180" Margin="0,10" Background="#252526" Foreground="#DCDCDC" BorderBrush="#3F3F46"/>
+                <UniformGrid Columns="2">
+                    <Button Content="Start" Click="StartPrime_Click" Margin="2" Padding="5"/>
+                    <Button Content="Stop" Click="StopPrime_Click" Margin="2" Padding="5"/>
+                    <Button Content="Pause" Click="PausePrime_Click" Margin="2" Padding="5"/>
+                    <Button Content="Resume" Click="ResumePrime_Click" Margin="2" Padding="5"/>
+                    <Button Content="Restart" Click="RestartPrime_Click" Margin="2" Padding="5" Grid.ColumnSpan="2"/>
+                </UniformGrid>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Column="1" BorderBrush="#3F3F46" BorderThickness="1" Margin="5" Padding="10" Background="#1E1E1E">
+            <StackPanel>
+                <TextBlock Text="Fibonacci Generator" Foreground="#D69D85" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                <UniformGrid Columns="2" Margin="0,5">
+                    <TextBlock Text="Count (opt):" Foreground="White" VerticalAlignment="Center"/>
+                    <TextBox Name="FibCountInput" Background="#333337" Foreground="White" BorderBrush="#3F3F46"/>
+                    <TextBlock/>
+                </UniformGrid>
+                <ListBox Name="FibListBox" Height="180" Margin="0,10" Background="#252526" Foreground="#DCDCDC" BorderBrush="#3F3F46"/>
+                <UniformGrid Columns="2">
+                    <Button Content="Start" Click="StartFib_Click" Margin="2" Padding="5"/>
+                    <Button Content="Stop" Click="StopFib_Click" Margin="2" Padding="5"/>
+                    <Button Content="Pause" Click="PauseFib_Click" Margin="2" Padding="5"/>
+                    <Button Content="Resume" Click="ResumeFib_Click" Margin="2" Padding="5"/>
+                    <Button Content="Restart" Click="RestartFib_Click" Margin="2" Padding="5" Grid.ColumnSpan="2"/>
+                </UniformGrid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
